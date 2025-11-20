@@ -21,24 +21,3 @@
 ![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
 
-
-# 📊 GitHub Stats:
-![Rishu's GitHub stats](https://github-readme-stats.vercel.app/api?username=dataspieler12345&show_icons=true&theme=radical)
-
-## 🏆 GitHub Trophies
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=dataspieler12345)
-
-### ✍️ Random Dev Quote
-![Random Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dataspieler12345&layout=compact)
-
----
-
-[![Visitors](https://visitor-badge.glitch.me/badge?page_id=dataspieler12345.profile)](https://github.com/dataspieler12345)
-
-<!-- Profile views top-right -->
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=dataspieler12345&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
